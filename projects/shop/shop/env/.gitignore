@@ -1,24 +1,17 @@
-*./env
-# Byte-compiled / optimized / compiled files
-__pycache__/
+# Ignore Python virtual environments
+/env/
+shopenv/
+
+# Ignore compiled Python files
 *.pyc
+__pycache__/
 
-# Virtual environment
-venv/
-env/
+# Ignore SQLite database files
+*.sqlite3
 
-# Database
-db.sqlite3
-
-# Media files
-media/
-
-# Log files
+# Ignore log files
 *.log
 
-# IDE-specific files
-.vscode/
-.idea/
-
-# Local settings (if separate from base settings)
-local_settings.py
+# Ignore specific directories
+/projects/shop/shop/env/
+/projects/shop/shop/shop/__pycache__/
