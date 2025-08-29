@@ -1,0 +1,24 @@
+*./env
+# Byte-compiled / optimized / compiled files
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+
+# Database
+db.sqlite3
+
+# Media files
+media/
+
+# Log files
+*.log
+
+# IDE-specific files
+.vscode/
+.idea/
+
+# Local settings (if separate from base settings)
+local_settings.py
